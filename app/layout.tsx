@@ -10,6 +10,9 @@ const geist = Geist({
 export const metadata: Metadata = {
   title: 'Mosier Labs',
   description: 'A collection of projects built by Kyle Mosier',
+  icons: {
+    apple: '/apple-icon.png',
+  },
 }
 
 export default function RootLayout({
