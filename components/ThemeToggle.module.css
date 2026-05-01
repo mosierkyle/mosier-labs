@@ -1,0 +1,15 @@
+.toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: var(--radius-sm);
+  color: var(--text-secondary);
+  transition: color 0.15s, background-color 0.15s;
+}
+
+.toggle:hover {
+  color: var(--text-primary);
+  background-color: var(--surface-hover);
+}
